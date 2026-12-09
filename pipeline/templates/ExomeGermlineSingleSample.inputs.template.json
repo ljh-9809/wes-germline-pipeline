@@ -1,0 +1,55 @@
+{
+  "ExomeGermlineSingleSample.sample_and_unmapped_bams": {
+    "sample_name": "SAMPLE_NAME",
+    "base_file_name": "SAMPLE_NAME",
+    "flowcell_unmapped_bams": [
+      "WES_ROOT/file_ubam/fast_ubam/SAMPLE_NAME.unmapped.bam"
+    ],
+    "final_gvcf_base_name": "SAMPLE_NAME",
+    "unmapped_bam_suffix": ".unmapped.bam"
+  },
+  "ExomeGermlineSingleSample.references": {
+    "contamination_sites_ud": "WES_ROOT/gatk_dir/contamination_sites/1000g.phase3.100k.b38.vcf.gz.dat.UD",
+    "contamination_sites_bed": "WES_ROOT/gatk_dir/contamination_sites/1000g.phase3.100k.b38.vcf.gz.dat.bed",
+    "contamination_sites_mu": "WES_ROOT/gatk_dir/contamination_sites/1000g.phase3.100k.b38.vcf.gz.dat.mu",
+    "calling_interval_list": "WES_ROOT/gatk_dir/exome_calling_regions.v1.interval_list",
+    "evaluation_interval_list": "WES_ROOT/gatk_dir/exome_evaluation_regions.v1.interval_list",
+    "haplotype_database_file": "WES_ROOT/gatk_dir/Homo_sapiens_assembly38.haplotype_database.txt",
+    "reference_fasta": {
+      "ref_dict": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.dict",
+      "ref_fasta": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta",
+      "ref_fasta_index": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta.fai",
+      "ref_alt": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta.64.alt",
+      "ref_sa": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta.64.sa",
+      "ref_amb": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta.64.amb",
+      "ref_bwt": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta.64.bwt",
+      "ref_ann": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta.64.ann",
+      "ref_pac": "WES_ROOT/gatk_dir/ref/Homo_sapiens_assembly38.fasta.64.pac"
+    },
+    "known_indels_sites_vcfs": [
+      "WES_ROOT/gatk_dir/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz",
+      "WES_ROOT/gatk_dir/Homo_sapiens_assembly38.known_indels.vcf.gz"
+    ],
+    "known_indels_sites_indices": [
+      "WES_ROOT/gatk_dir/Mills_and_1000G_gold_standard.indels.hg38.vcf.gz.tbi",
+      "WES_ROOT/gatk_dir/Homo_sapiens_assembly38.known_indels.vcf.gz.tbi"
+    ],
+    "dbsnp_vcf": "WES_ROOT/gatk_dir/Homo_sapiens_assembly38.dbsnp138.vcf",
+    "dbsnp_vcf_index": "WES_ROOT/gatk_dir/Homo_sapiens_assembly38.dbsnp138.vcf.idx"
+  },
+  "ExomeGermlineSingleSample.scatter_settings": {
+    "haplotype_scatter_count": 3,
+    "break_bands_at_multiples_of": 0
+  },
+  "ExomeGermlineSingleSample.target_interval_list": "WES_ROOT/interval_list/target.interval_list",
+  "ExomeGermlineSingleSample.bait_interval_list": "WES_ROOT/interval_list/bait.interval_list",
+  "ExomeGermlineSingleSample.bait_set_name": "CHANGEME_bait_set",
+  "ExomeGermlineSingleSample.papi_settings": {
+    "preemptible_tries": 3,
+    "agg_preemptible_tries": 3
+  },
+  "ExomeGermlineSingleSample.AggregatedBamQC.CollectReadgroupBamQualityMetrics.collect_gc_bias_metrics": false,
+  "ExomeGermlineSingleSample.AggregatedBamQC.CollectAggregationMetrics.collect_gc_bias_metrics": false,
+  "ExomeGermlineSingleSample.UnmappedBamToAlignedBam.CheckContamination.disable_sanity_check": true,
+  "ExomeGermlineSingleSample.cloud_provider": "gcp"
+}

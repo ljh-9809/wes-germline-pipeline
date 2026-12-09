@@ -1,0 +1,21 @@
+# 코호트별 실제 입력/산출물은 커밋하지 않는다
+sample_list.txt
+*.sample_map
+json_inputs/
+input_jsons_all/
+cromwell-executions/
+cromwell-workflow-logs/
+logs*/
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.g.vcf.gz
+*.g.vcf.gz.tbi
+*.fastq.gz
+*.interval_list
+all_samples.txt
+ubam/
